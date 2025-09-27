@@ -1,0 +1,41 @@
+{
+  "insights": [
+    {
+      "title": "fallback - insufficient LLM JSON",
+      "confidence": 0.9250426095515468,
+      "supporting_stats": {},
+      "recommendation": "Rerun with different prompt or model."
+    }
+  ],
+  "global_metrics": {
+    "rating": {
+      "mean": 4.189542336669291,
+      "median": 4.3,
+      "min": 1.0,
+      "max": 19.0,
+      "std": 0.5454518360959814
+    },
+    "reviews": {
+      "mean": 405865.42305464373,
+      "median": 1678.5,
+      "min": 0.0,
+      "max": 78158306.0,
+      "std": 2696650.591825999
+    },
+    "installs": {
+      "mean": 14089742.85288748,
+      "median": 100000.0,
+      "min": 0.0,
+      "max": 1000000000.0,
+      "std": 80052535.55436844
+    },
+    "price": {
+      "mean": 1.0307009075111024,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 400.0,
+      "std": 16.277842516338445
+    }
+  },
+  "recommendations": []
+}
